@@ -1,0 +1,16 @@
+{
+  "connector.class": "io.debezium.connector.postgresql.PostgresConnector",
+  "database.hostname": "postgres",
+  "database.port": "5432",
+  "database.user": "debezium",
+  "database.password": "debezium",
+  "database.dbname": "bank",
+  "topic.prefix": "bank",
+  "plugin.name": "pgoutput",
+  "slot.name": "account_slot",
+  "publication.name": "account_publication",
+  "publication.autocreate.mode": "disabled",
+  "table.include.list": "public.account",
+  "snapshot.mode": "initial",
+  "provide.transaction.metadata": "true"
+}
